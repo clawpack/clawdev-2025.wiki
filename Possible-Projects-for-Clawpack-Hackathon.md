@@ -5,3 +5,6 @@
 Note that some of the [projects proposed](https://github.com/clawpack/geoclawdev-2025/wiki/Possible-Projects-for-GeoClaw-Hackathon) for the [May 2025 GeoClaw Hackathon](https://www.clawpack.org/geoclawdev-2025/) still need more work.
 
 ## Possible topics for the hackathon:
+
+- Marsha, Keh-Ming, Randy: Continue working on converting free-surface mfluid code to work with AMRClaw.
+- Randy: Get feedback on [GeoClaw Tsunami Tutorial](https://rjleveque.github.io/geoclaw_tsunami_tutorial/intro.html).
