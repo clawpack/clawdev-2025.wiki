@@ -6,5 +6,6 @@ Note that some of the [projects proposed](https://github.com/clawpack/geoclawdev
 
 ## Possible topics for the hackathon:
 
-- Marsha, Keh-Ming, Randy: Continue working on converting free-surface mfluid code to work with AMRClaw.
+- Marsha, Keh-Ming, Randy: Continue working on converting free-surface mfluid code to work with AMRClaw, for adaptivity and parallelization.
+- Marsha: Help Carlos with filpatch problem in new hyperbolic formulation with dispersion.
 - Randy: Get feedback on [GeoClaw Tsunami Tutorial](https://rjleveque.github.io/geoclaw_tsunami_tutorial/intro.html).
